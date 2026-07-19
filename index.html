@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Teaching</h1>
+    <p class="tagline">A home for lessons, notes, and resources.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>
+        This site is served locally. Edit <code>index.html</code>,
+        <code>styles.css</code>, and <code>app.js</code> to build out your
+        teaching materials.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Getting started</h2>
+      <ol>
+        <li>Run the local server: <code>./serve.sh</code></li>
+        <li>Open <a href="http://localhost:8000">http://localhost:8000</a></li>
+        <li>Start editing the files &mdash; refresh to see changes.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Status</h2>
+      <p id="status">Loading&hellip;</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Served on <span id="host"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
